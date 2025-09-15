@@ -26,6 +26,4 @@ Worked with freelance clients — from gathering requirements to delivering fini
 - Car auction parser (USA)  
 - Automatic Telegram account registrar  
 - Automatic MTS account registrar  
-- Steam account changer (email switch automation)  
-
-📬 **Contacts:** [Telegram](https://t.me/che1zi)
+- Steam account changer (email switch automation)
